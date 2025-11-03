@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables
+.env
+
+# Alembic (SQLAlchemy migrations)
+alembic/versions/*.pyc
+
+# SQLite (if used)
+*.sqlite3
+*.db
+
+# Logs
+*.log
+*.pid
+
+# VS Code
+.vscode/
+
+# Pytest
+.cache/
+.pytest_cache/
+
+# Coverage reports
+htmlcov/
+.coverage
+coverage.xml
+
+# MyPy
+.mypy_cache/
+
+# Pyright
+pyrightconfig.json
+
+# Docker
+*.pid
+*.seed
+docker-compose.override.yml
+__docker_volume/
+
+# Others
+.DS_Store
+Thumbs.db
+
+# Postgres db
+postgres
+
+celerybeat-schedule
